@@ -1,7 +1,7 @@
 {
   "name": "trexo-engineering-website",
   "version": "1.0.0",
-  "description": "Trexo Engineering & Construction Company Website",
+  "description": "Trexo Engineering & Construction Company Website with Payment Processing",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -29,9 +29,11 @@
   "keywords": [
     "construction",
     "engineering",
-    "nodejs",
-    "express"
+    "trexo",
+    "payments",
+    "crypto",
+    "website"
   ],
-  "author": "Trexo Engineering & Construction",
+  "author": "Trexo Engineering Team",
   "license": "MIT"
 }
